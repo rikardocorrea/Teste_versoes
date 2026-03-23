@@ -1,0 +1,1 @@
+const numUm = prompt("Digite o primeiro número:");
